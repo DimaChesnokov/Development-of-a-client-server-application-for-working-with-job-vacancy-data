@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+requests
+psycopg2-binary
+python-dotenv
+pydantic
+streamlit
+pandas
+matplotlib
+kafka-python
+scikit-learn
+joblib
+kafka-python
+beautifulsoup4
+lxml
